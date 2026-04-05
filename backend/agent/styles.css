@@ -1,0 +1,203 @@
+/* Shared styles for agent login and chat pages
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #4a90e2, #50e3c2);
+  margin: 0;
+  padding: 0;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  height: 1px; 
+  width: 1px; 
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap; 
+}
+
+.login-container, .chat-container {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  padding: 2rem;
+  width: 90%;
+  max-width: 480px;
+  box-sizing: border-box;
+}
+
+.login-box {
+  text-align: center;
+}
+
+.voice-prompt {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.status-message {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: #555;
+  min-height: 1.5em;
+}
+
+.btn-primary, .btn-secondary {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  user-select: none;
+  margin: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: #357ABD;
+  outline: none;
+}
+
+.btn-secondary {
+  background-color: #50e3c2;
+  color: #fff;
+}
+
+.btn-secondary:hover, .btn-secondary:focus {
+  background-color: #3bb89f;
+  outline: none;
+}
+
+.chat-window {
+  background: #f9f9f9;
+  border-radius: 12px;
+  height: 400px;
+  overflow-y: auto;
+  padding: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+}
+
+.chat-message {
+  max-width: 75%;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 16px;
+  font-size: 1rem;
+  line-height: 1.3;
+  word-wrap: break-word;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.chat-message.customer {
+  background-color: #e1f5fe;
+  color: #0277bd;
+  margin-left: 0;
+  border-bottom-left-radius: 0;
+}
+
+.chat-message.agent {
+  background-color: #c8e6c9;
+  color: #2e7d32;
+  margin-left: auto;
+  border-bottom-right-radius: 0;
+}
+
+.chat-controls {
+  text-align: center;
+} */
+body {
+  font-family: Segoe UI, sans-serif;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.section {
+  margin-bottom: 15px;
+}
+
+#queryBox, #responseBox {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: none;
+  font-size: 1rem;
+  background: #f9f9f9;
+  margin-bottom: 10px;
+}
+
+#sendToCustomerBtn {
+  padding: 8px 16px;
+  font-size: 1rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#sendToCustomerBtn:hover {
+  background-color: #0056b3;
+}
+
+#logBox {
+  background: white;
+  border: 1px solid #ccc;
+  height: 250px;
+  overflow-y: auto;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.log-entry {
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.log-entry.customer {
+  background-color: #d0f0ff;
+}
+
+.log-entry.ai {
+  background-color: #e0e0e0;
+}
+
+.log-entry.agent {
+  background-color: #f0ffe0;
+}
+
+.log-entry.alert {
+  background-color: #ffe0e0;
+  border: 2px solid red;
+  color: #990000;
+  font-weight: bold;
+}
+
+.log-entry.system {
+  background-color: #f9f9cc;
+  font-style: italic;
+}
+
+.log-entry.error {
+  color: red;
+}

@@ -1,0 +1,121 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent Login - Voice Accessible</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="login-container" role="main" aria-label="Agent login page">
+    <h1 class="visually-hidden" id="login-title">Agent Login</h1>
+    <div class="login-box" aria-labelledby="login-title">
+      <p id="voice-prompt" aria-live="assertive" aria-atomic="true" class="voice-prompt">
+        Please login
+      </p>
+      <button id="start-login" class="btn-primary" aria-describedby="voice-prompt" aria-label="Start voice login">
+        Start Voice Login
+      </button>
+      <p id="login-status" aria-live="polite" aria-atomic="true" class="status-message"></p>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    
+    window.onload = () => {
+      const promptText = document.getElementById('voice-prompt').textContent;
+      if ('speechSynthesis' in window) {
+        const utterance = new SpeechSynthesisUtterance(promptText);
+        speechSynthesis.speak(utterance);
+      }
+    };
+  </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Agent Dashboard - VISTA</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f7fa;
+      padding: 40px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #1a73e8;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .box h3 {
+      margin-top: 0;
+      color: #0077cc;
+    }
+
+    #alert-box {
+      background: #ffcccc;
+      border: 1px solid red;
+      padding: 15px;
+      margin-top: 20px;
+      display: none;
+      font-weight: bold;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    #send-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #send-btn:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <h1>🧑‍💼 VISTA Agent Dashboard</h1>
+
+  <div class="box">
+    <h3>📩 Customer Query</h3>
+    <p id="customer-query">Waiting for query...</p>
+  </div>
+
+  <div class="box">
+    <h3>🤖 Model Response</h3>
+    <p id="model-response">Model response will appear here.</p>
+    <button id="send-btn">Send to Customer (Alt+Tab or Click)</button>
+  </div>
+
+  <div class="box">
+    <h3>🗣 Agent Reply (Voice)</h3>
+    <p id="agent-reply">Press V to speak if customer is not satisfied.</p>
+  </div>
+
+  <div id="alert-box">⚠ Customer is NOT satisfied. Press V to speak a reply.</div>
+
+  <script src="app.js"></script>
+</body>
+</html>

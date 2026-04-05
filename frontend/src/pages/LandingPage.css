@@ -1,0 +1,29 @@
+/* src/pages/LandingPage.css */
+.landing-container {
+  text-align: center;
+  padding: 60px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.button-group {
+  margin-top: 30px;
+}
+
+.login-button {
+  font-size: 18px;
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+
+.login-button.secondary {
+  background-color: #6c757d;
+}
+
+.login-button:hover {
+  opacity: 0.9;
+}
